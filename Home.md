@@ -17,12 +17,14 @@ sudo apt-get update
 sudo apt-get install -y cmake
 sudo apt-get install -y libssl-dev
 ```
-* Boost 1.71.0
+* Boost 1.72.0
   * https://github.com/boostorg/boost
-  * download libboost1.71.0 https://www.boost.org/users/history/version_1_71_0.html
+  * download libboost1.72.0 https://www.boost.org/users/history/version_1_72_0.html
+  * download patch `wget https://www.boost.org/patches/1_72_0/0001-revert-cease-dependence-on-range.patch`
   ```sh
-  tar xzvf boost_1_71_0.tar.gz
-  cd boost_1_71_0
+  tar xzvf boost_1_72_0.tar.gz
+  patch -p1 < 0001-revert-cease-dependence-on-range.patch  # Apply Patch
+  cd boost_1_72_0
   ./bootstrap.sh
   ./b2 install
   ```
@@ -35,6 +37,9 @@ sudo apt-get install -y libssl-dev
                       libboost-chrono-dev libboost-thread-dev
   ```
 ### Build
+```sh
+git checkout develop
+```
 ```sh
 # cmake ..
 -- The C compiler identification is GNU 7.4.0
