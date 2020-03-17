@@ -11,12 +11,14 @@ Welcome to the webserver_samples wiki!
 sudo CAMERA=opencv python3 app.py
 ```
 
-### beast
+## beast
 ```
 sudo apt-get update
 sudo apt-get install cmake
 sudo apt-get install libssl-dev
 ```
+### Boost
+* download libboost1.72.0 https://www.boost.org/users/download/#live
 ```
 sudo add-apt-repository ppa:mhier/libboost-latest
 sudo apt update
