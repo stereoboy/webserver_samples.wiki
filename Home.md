@@ -15,10 +15,9 @@ sudo CAMERA=opencv python3 app.py
 ```
 sudo apt-get install cmake
 sudo apt-get install libssl-dev
-sudo apt-get install libboost-dev
-sudo apt-get install libboost-filesystem-dev
-sudo apt-get install libboost-system-dev
-sudo apt-get install libboost-coroutine-dev
-sudo apt-get install libboost-chrono-dev
-sudo apt-get install libboost-thread-dev
+```
+```
+sudo add-apt-repository ppa:mhier/libboost-latest
+sudo apt update
+sudo apt-get install libboost-dev libboost-filesystem-dev libboost-system-dev libboost-coroutine-dev libboost-chrono-dev libboost-thread-dev
 ```
