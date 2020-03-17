@@ -20,7 +20,8 @@ sudo apt-get install -y libssl-dev
 * Boost 1.72.0
   * https://github.com/boostorg/boost
   * download libboost1.72.0 https://www.boost.org/users/history/version_1_72_0.html
-  * download patch `wget https://www.boost.org/patches/1_72_0/0001-revert-cease-dependence-on-range.patch`
+  * https://github.com/boostorg/coroutine/pull/45
+    * download patch `wget https://www.boost.org/patches/1_72_0/0001-revert-cease-dependence-on-range.patch`
   ```sh
   tar xzvf boost_1_72_0.tar.gz
   patch -p1 < 0001-revert-cease-dependence-on-range.patch  # Apply Patch
