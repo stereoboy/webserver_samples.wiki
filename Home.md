@@ -13,6 +13,7 @@ sudo CAMERA=opencv python3 app.py
 
 ### beast
 ```
+sudo apt-get update
 sudo apt-get install cmake
 sudo apt-get install libssl-dev
 ```
