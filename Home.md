@@ -18,7 +18,8 @@ sudo apt-get install -y cmake
 sudo apt-get install -y libssl-dev
 ```
 ### Boost
-* download libboost1.72.0 https://www.boost.org/users/download/#live
+* download libboost1.71.0 https://www.boost.org/users/history/version_1_71_0.html
+* ~download libboost1.72.0 https://www.boost.org/users/download/#live~
 ```
 sudo add-apt-repository ppa:mhier/libboost-latest
 sudo apt update
