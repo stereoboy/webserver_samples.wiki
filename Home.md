@@ -19,5 +19,7 @@ sudo apt-get install libssl-dev
 ```
 sudo add-apt-repository ppa:mhier/libboost-latest
 sudo apt update
-sudo apt-get install libboost-dev libboost-filesystem-dev libboost-system-dev libboost-coroutine-dev libboost-chrono-dev libboost-thread-dev
+sudo apt-get install libboost-dev libboost-filesystem-dev \ 
+                      libboost-system-dev libboost-coroutine-dev \
+                      libboost-chrono-dev libboost-thread-dev
 ```
