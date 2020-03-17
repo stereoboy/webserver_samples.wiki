@@ -14,8 +14,8 @@ sudo CAMERA=opencv python3 app.py
 ## beast
 ```
 sudo apt-get update
-sudo apt-get install cmake
-sudo apt-get install libssl-dev
+sudo apt-get install -y cmake
+sudo apt-get install -y libssl-dev
 ```
 ### Boost
 * download libboost1.72.0 https://www.boost.org/users/download/#live
