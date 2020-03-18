@@ -5,6 +5,14 @@
 * https://medium.com/@petehouston/streaming-webcam-to-http-using-vlc-dda7259176c9
 
 ```
-vlc_streaming_out.sh // start streaming video out
-vlc_streaming_in.sh  // play video player from stream through http
+sh vlc_streaming_out.sh // start streaming video out
+sh vlc_streaming_in.sh  // play video player from stream through http
+```
+
+## Video Streaming with mplayer
+## References
+* https://medium.com/@petehouston/play-webcam-using-mplayer-fb4b8729ff88
+
+```
+sh mplayer_play_video0.sh
 ```
