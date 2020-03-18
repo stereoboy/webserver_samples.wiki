@@ -1,4 +1,14 @@
 Welcome to the webserver_samples wiki!
+
+
+
+# Web SPA
+## Angular
+* Tensorboard uses Angular
+## React
+* Facebook
+
+# Web App Framework
 ## cam_webserver
 ### References
 * https://www.instructables.com/id/Video-Streaming-Web-Server/
