@@ -1,2 +1,3 @@
 [[Home]]
-  - [[uWebSockets]]
+- [[uWebSockets]]
+- [[Web HOWTO]]
