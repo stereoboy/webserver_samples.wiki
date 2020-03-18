@@ -1,10 +1,13 @@
-Welcome to the webserver_samples wiki!
+# References
+* https://stackshare.io/stackups/flask-vs-tornado
+* https://spoqa.github.io/2012/05/07/about-flask-request.html
 
 
 
 # Web SPA
 ## Angular
 * Tensorboard uses Angular
+* https://www.youtube.com/watch?v=E-UW8fJBNvs&list=PLs_XsVQJKaBk_JN5RctLmmVrGwEzpzqaj&index=2&frags=wn
 ## React
 * Facebook
 
