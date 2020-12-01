@@ -10,7 +10,8 @@
 * https://www.youtube.com/watch?v=E-UW8fJBNvs&list=PLs_XsVQJKaBk_JN5RctLmmVrGwEzpzqaj&index=2&frags=wn
 ## React
 * Facebook
-
+* 5 Reasons to use Nodejs with React for Web Development
+  * https://www.simform.com/use-nodejs-with-react/#:~:text=Nodejs%20uses%20a%20speed%20optimized,directly%20in%20the%20Nodejs%20environment.
 # Web App Framework
 ## cam_webserver
 ### References
