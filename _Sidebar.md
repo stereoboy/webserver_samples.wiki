@@ -2,5 +2,5 @@
 - [[uWebSockets]]
 - [[Web HOWTO]]
 - [[VideoStreaming]]
-[[Web SPA]]
+#### Web SPA
 - [[React]]
