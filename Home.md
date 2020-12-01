@@ -3,8 +3,13 @@
   * https://stackshare.io/stackups/flask-vs-tornado
 * https://spoqa.github.io/2012/05/07/about-flask-request.html
 
+* Web Developer-roadmap
+  * https://roadmap.sh/
+  * https://github.com/kamranahmedse/developer-roadmap
 
 
+* npx/npm/Yarn
+  * TODO // Study해서 정리하자!!!
 # Web SPA
 ## Angular
 * Tensorboard uses Angular
