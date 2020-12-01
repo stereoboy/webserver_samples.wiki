@@ -1,5 +1,6 @@
 # References
-* https://stackshare.io/stackups/flask-vs-tornado
+* Flask VS Tornado
+  * https://stackshare.io/stackups/flask-vs-tornado
 * https://spoqa.github.io/2012/05/07/about-flask-request.html
 
 
@@ -24,6 +25,8 @@
 ```
 sudo CAMERA=opencv python3 app.py
 ```
+## How To Create a React + Flask Project
+* https://blog.miguelgrinberg.com/post/how-to-create-a-react--flask-project
 
 ## Boost.Beast
 ```
