@@ -1,4 +1,6 @@
 # References
+* How to Study Web
+  * https://www.youtube.com/watch?v=NeEaTeYcFhE&list=PLv2d7VI9OotQ1F92Jp9Ce7ovHEsuRQB3Y
 * Flask VS Tornado
   * https://stackshare.io/stackups/flask-vs-tornado
 * https://spoqa.github.io/2012/05/07/about-flask-request.html
