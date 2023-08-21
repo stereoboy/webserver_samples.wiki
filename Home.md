@@ -12,7 +12,7 @@
 
 * npx/npm/Yarn
   * TODO // Study해서 정리하자!!!
-# Web SPA
+# Web SPA (Single Page Application)
 ## Angular
 * Tensorboard uses Angular
 * https://www.youtube.com/watch?v=E-UW8fJBNvs&list=PLs_XsVQJKaBk_JN5RctLmmVrGwEzpzqaj&index=2&frags=wn
