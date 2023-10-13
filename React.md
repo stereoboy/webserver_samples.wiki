@@ -4,10 +4,11 @@
   * https://react.dev/
 
 ## Tutorial
-
-* React Tutorial
+* 벨로퍼트와 함께하는 모던 리액트
+  * https://react.vlpt.us/
+* uijoe 유아이조 React Tutorial
   * https://youtu.be/KAMLhuWDrEI?si=eTQ7ATC6HGvUlX6b
-* React
+* 코딩 알려주는 누나
   * https://youtu.be/qcphnSqneE0?si=GXGGwtzKi59S9egA
   * https://youtu.be/MeZ3FCTub3I?si=hfXPPcVdDlkOJnMI
   * https://youtu.be/TFLvKGhrAwM?si=zzQN7-PmkVVjHkjS 
