@@ -4,6 +4,9 @@
   * https://react.dev/
 
 ## Tutorial
+
+* React Tutorial
+  * https://youtu.be/KAMLhuWDrEI?si=eTQ7ATC6HGvUlX6b
 * React
   * https://youtu.be/qcphnSqneE0?si=GXGGwtzKi59S9egA
   * https://youtu.be/MeZ3FCTub3I?si=hfXPPcVdDlkOJnMI
