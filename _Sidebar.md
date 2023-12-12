@@ -6,5 +6,3 @@
 #### Python Backend
 - [[django]]
 - [[flask]]
-#### Web SPA
-- [[React]]
