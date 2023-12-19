@@ -6,3 +6,5 @@
 #### Python Backend
 - [[django]]
 - [[flask]]
+#### DB
+- [[MongoDB]]
