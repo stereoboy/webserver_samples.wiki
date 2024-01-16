@@ -7,6 +7,8 @@
 * https://www.mongodb.com/docs/manual/reference/method/
 * https://www.mongodb.com/docs/v3.6/reference/mongo-shell/
 ## Simple Command Mongo Shell
+* Reference
+  * https://cinema4dr12.tistory.com/735
 * drop (reset) the used database
 
   ```
