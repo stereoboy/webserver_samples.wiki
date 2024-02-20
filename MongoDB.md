@@ -52,3 +52,40 @@
   { "_id" : ObjectId("6581450f81906e6c5837f645"), "chat" : "test message", "user" : { "id" : ObjectId("658143474a641c80a368255e"), "name" : "test" }, "__v" : 0 }
   { "_id" : ObjectId("6581a53e81906e6c5837f650"), "chat" : "message", "user" : { "id" : ObjectId("6581a53881906e6c5837f64d"), "name" : "user1" }, "__v" : 0 }
   ```
+* drop (reset) DB
+  ```
+  $ mongo
+  MongoDB shell version v3.6.8
+  connecting to: mongodb://127.0.0.1:27017
+  Implicit session: session { "id" : UUID("b1d5c48f-6771-4ae7-9648-33951ad876a9") }
+  MongoDB server version: 3.6.8
+  Server has startup warnings:
+  2023-12-26T09:05:28.550+0900 I STORAGE  [initandlisten]
+  2023-12-26T09:05:28.550+0900 I STORAGE  [initandlisten] ** WARNING: Using the XFS filesystem is strongly recommended with the WiredTiger storage engine
+  2023-12-26T09:05:28.550+0900 I STORAGE  [initandlisten] **          See http://dochub.mongodb.org/core/prodnotes-filesystem
+  2023-12-26T09:05:29.175+0900 I CONTROL  [initandlisten]
+  2023-12-26T09:05:29.175+0900 I CONTROL  [initandlisten] ** WARNING: Access control is not enabled for the database.
+  2023-12-26T09:05:29.175+0900 I CONTROL  [initandlisten] **          Read and write access to data and configuration is unrestricted.
+  2023-12-26T09:05:29.175+0900 I CONTROL  [initandlisten]
+  > show db
+  2023-12-26T23:14:03.720+0900 E QUERY    [thread1] Error: don't know how to show [db] :
+  shellHelper.show@src/mongo/shell/utils.js:997:11
+  shellHelper@src/mongo/shell/utils.js:750:15
+  @(shellhelp2):1:1
+  > show dbs
+  admin                 0.000GB
+  config                0.000GB
+  local                 0.000GB
+  nesfr_command_center  0.000GB
+  > use nesfr_command_center
+  switched to db nesfr_command_center
+  > db.getCollectionNames()
+  [ "agents", "controllers", "users" ]
+  > db.agents.drop()
+  true
+  > db.getCollectionNames()
+  [ "controllers", "users" ]
+  > db.dropDatabase()
+  { "dropped" : "nesfr_command_center", "ok" : 1 }
+  >
+  ```
